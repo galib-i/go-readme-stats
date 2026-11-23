@@ -38,32 +38,32 @@
 
         
         
-          <rect mask="url(#rect-mask)" x="0%" y="0" width="38.7%" height="100%" fill="#00ADD8"/>
+          <rect mask="url(#rect-mask)" x="0%" y="0" width="38.6%" height="100%" fill="#00ADD8"/>
           
         
-          <rect mask="url(#rect-mask)" x="38.7%" y="0" width="30.7%" height="100%" fill="#f1e05a"/>
+          <rect mask="url(#rect-mask)" x="38.6%" y="0" width="30.7%" height="100%" fill="#f1e05a"/>
            
-            <rect x="38.7%" y="0" width="0.6%" height="100%" fill="#0D1117"/>
+            <rect x="38.6%" y="0" width="0.6%" height="100%" fill="#0D1117"/>
           
         
-          <rect mask="url(#rect-mask)" x="69.4%" y="0" width="15.6%" height="100%" fill="#b07219"/>
+          <rect mask="url(#rect-mask)" x="69.3%" y="0" width="15.6%" height="100%" fill="#b07219"/>
            
-            <rect x="69.4%" y="0" width="0.6%" height="100%" fill="#0D1117"/>
+            <rect x="69.3%" y="0" width="0.6%" height="100%" fill="#0D1117"/>
           
         
-          <rect mask="url(#rect-mask)" x="85%" y="0" width="12.2%" height="100%" fill="#3572A5"/>
+          <rect mask="url(#rect-mask)" x="84.89999999999999%" y="0" width="12.2%" height="100%" fill="#3572A5"/>
            
-            <rect x="85%" y="0" width="0.6%" height="100%" fill="#0D1117"/>
+            <rect x="84.89999999999999%" y="0" width="0.6%" height="100%" fill="#0D1117"/>
           
         
-          <rect mask="url(#rect-mask)" x="97.2%" y="0" width="2%" height="100%" fill="#336790"/>
+          <rect mask="url(#rect-mask)" x="97.1%" y="0" width="2%" height="100%" fill="#336790"/>
            
-            <rect x="97.2%" y="0" width="0.6%" height="100%" fill="#0D1117"/>
+            <rect x="97.1%" y="0" width="0.6%" height="100%" fill="#0D1117"/>
           
         
-          <rect mask="url(#rect-mask)" x="99.2%" y="0" width="0.8%" height="100%" fill="#3178c6"/>
+          <rect mask="url(#rect-mask)" x="99.1%" y="0" width="0.9%" height="100%" fill="#3178c6"/>
            
-            <rect x="99.2%" y="0" width="0.6%" height="100%" fill="#0D1117"/>
+            <rect x="99.1%" y="0" width="0.6%" height="100%" fill="#0D1117"/>
           
         
       </svg>
@@ -74,7 +74,7 @@
             <circle cx="5" cy="6" r="4.5" fill="#00ADD8"/>
             <text x="18" y="10.5" class="lang-name">
               <tspan class="lang-name-bold">Go</tspan>
-              <tspan class="lang-percent">38.7%</tspan>
+              <tspan class="lang-percent">38.6%</tspan>
             </text>
           </g>
         
@@ -114,7 +114,7 @@
             <circle cx="5" cy="6" r="4.5" fill="#3178c6"/>
             <text x="18" y="10.5" class="lang-name">
               <tspan class="lang-name-bold">TypeScript</tspan>
-              <tspan class="lang-percent">0.8%</tspan>
+              <tspan class="lang-percent">0.9%</tspan>
             </text>
           </g>
         
